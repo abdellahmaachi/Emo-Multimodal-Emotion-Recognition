@@ -1,0 +1,74 @@
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# Caches et artefacts Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.ipynb_checkpoints/
+*.egg-info/
+.eggs/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+
+# Secrets locaux (conserver les exemples de configuration)
+.env
+.env.*
+!.env.example
+
+# Datasets : conserver les scripts et configurations hors de ces dossiers
+datasets/
+data/raw/
+data/processed/
+data/interim/
+data/external/
+
+# Fichiers temporaires, notamment les enregistrements audio et video
+tmp/
+temp/
+uploads/
+recordings/
+*.tmp
+*.temp
+
+# Poids, checkpoints et exports volumineux des modeles
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.safetensors
+*.tflite
+*.pb
+*.weights
+*.weights.*
+*.ckpt.*
+pytorch_model*.bin
+tf_model*.index
+tf_model*.data-*
+
+# Dependances et fichiers generes Node / Angular
+node_modules/
+.angular/
+.cache/
+dist/
+build/
+out-tsc/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
